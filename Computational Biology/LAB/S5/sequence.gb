@@ -1,0 +1,38 @@
+LOCUS       PF491297                  24 bp    DNA     linear   PAT 15-NOV-2024
+DEFINITION  KR 1020230159460-A/3: COMPOUNDS FOR USE IN THE TREATMENT AND
+            PREVENTION OF COVID- 19.
+ACCESSION   PF491297
+VERSION     PF491297.1
+KEYWORDS    KR 1020230159460-A/3.
+SOURCE      Severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2)
+  ORGANISM  Severe acute respiratory syndrome coronavirus 2
+            Viruses; Riboviria; Orthornavirae; Pisuviricota; Pisoniviricetes;
+            Nidovirales; Cornidovirineae; Coronaviridae; Orthocoronavirinae;
+            Betacoronavirus; Sarbecovirus; Betacoronavirus pandemicum.
+REFERENCE   1  (bases 1 to 24)
+  AUTHORS   Szekeres,T. and JAger,W.
+  TITLE     COMPOUNDS FOR USE IN THE TREATMENT AND PREVENTION OF COVID- 19
+  JOURNAL   Patent: KR 1020230159460-A 3 21-NOV-2023;
+            SZEKERES, Thomas|JAGER, Walter
+COMMENT     KN   KR 1020237034194-A/3
+            AN   KR 1020237034194
+            AD   2023-10-06
+            PN   KR 1020230159460
+            PD   2023-11-21
+            AT   COMPOUNDS FOR USE IN THE TREATMENT AND PREVENTION OF COVID- 19
+            AI   Szekeres, Thomas|JAger, Walter
+            AA   SZEKERES, Thomas|JAGER, Walter
+            PR   EP 21164852=2021-03-25|EP 21164854=2021-03-25
+            OS   SARS-CoV-2
+            TY   DNA
+            FH   Key   Location/Qualifiers.
+FEATURES             Location/Qualifiers
+     source          1..24
+                     /organism="Severe acute respiratory syndrome coronavirus
+                     2"
+                     /mol_type="unassigned DNA"
+                     /db_xref="taxon:2697049"
+ORIGIN      
+        1 accccgcatt acgtttggtg gacc
+//
+
